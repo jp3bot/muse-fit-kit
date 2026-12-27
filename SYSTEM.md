@@ -14,7 +14,8 @@ against yesterday.
 1. Start from the locked reference image. Always. No exceptions for "just
    this once" — that exception is the drift vector.
 2. State the fixed features in the edit request itself (paste the list).
-3. Before publishing, check the draft feature by feature: counts (horns,
+3. Before publishing, check the draft against the character's reference
+   card, then feature by feature: counts (horns,
    fins, stripes), proportions, eyes, and the drift markers you wrote down.
    Regenerate on any miss; don't publish and fix tomorrow.
 4. File the result as a new version (below).

@@ -18,6 +18,9 @@ storage you like.
 2. **A fixed-feature list.** Write down what must never change (counts, shapes,
    colours, proportions) and what counts as a drift marker. Check every draft
    against the list before it ships. See `FEATURES-template.md`.
+2b. **A reference card.** Combine the locked image, the must-never-change
+   list and the drift markers into ONE image per character, so the check
+   takes a glance instead of opening three files. See `REFERENCE-CARD.md`.
 3. **One zip per version.** A storage folder holds the current images loose
    (visible at a glance) plus one zip per version: that version's images, a
    `DETAILS.md`, and the exact `PROMPT.md` used to make it. Versions are
@@ -35,6 +38,7 @@ storage you like.
 README.md               ← this file
 SYSTEM.md               ← the full rules and workflow
 FEATURES-template.md    ← blank fixed-feature checklist to copy per character
+REFERENCE-CARD.md       ← how to build the one-glance check card per character
 FIRE-DRILL.md           ← how to test that your prompts can rebuild the character
 VERSIONS.md             ← the version log (append-only)
 versions/
